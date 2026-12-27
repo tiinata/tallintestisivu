@@ -39,7 +39,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .menu-button { display: none; width: 44px; height: 44px; border: 1px solid rgba(255,255,255,.55); border-radius: 50%; background: transparent; color: white; cursor: pointer; }
 .menu-button span { display: block; width: 18px; height: 2px; margin: 4px auto; background: currentColor; }
 
-.hero { min-height: 660px; position: relative; display: flex; align-items: end; color: white; background: linear-gradient(90deg, rgba(20,43,31,.82), rgba(20,43,31,.2)), url("images/ylakuva-talli.jpg") center 58% / cover no-repeat; }
+.hero { min-height: 660px; position: relative; display: flex; align-items: end; color: white; background: linear-gradient(90deg, rgba(20,43,31,.82), rgba(20,43,31,.2)), url("ylakuva-talli.jpg") center 58% / cover no-repeat; }
 .hero-inner { max-width: 1180px; width: 100%; margin: 0 auto; padding: 180px 24px 88px; }
 .eyebrow { margin: 0 0 14px; text-transform: uppercase; letter-spacing: .16em; font-size: .76rem; font-weight: 800; }
 .hero h1 { max-width: 780px; margin: 0 0 18px; font-family: Georgia, serif; font-size: clamp(3.2rem, 7vw, 6.3rem); line-height: .96; letter-spacing: -.045em; }
@@ -85,7 +85,7 @@ main { overflow: hidden; }
 .contact-list { list-style: none; padding: 0; margin: 0; }
 .contact-list li + li { margin-top: 10px; }
 .contact-list a { text-decoration-thickness: 1px; text-underline-offset: 3px; }
-.map-link { min-height: 240px; border-radius: var(--radius); display: flex; flex-direction: column; justify-content: end; padding: 34px; text-decoration: none; color: white; background: linear-gradient(0deg, rgba(32,55,43,.84), rgba(32,55,43,.05)), url("images/12-hevoset-ulkona.jpg") center / cover no-repeat; }
+.map-link { min-height: 240px; border-radius: var(--radius); display: flex; flex-direction: column; justify-content: end; padding: 34px; text-decoration: none; color: white; background: linear-gradient(0deg, rgba(32,55,43,.84), rgba(32,55,43,.05)), url("12-hevoset-ulkona.jpg") center / cover no-repeat; }
 .map-link strong { font-family: Georgia, serif; font-size: 1.55rem; }
 
 .page-hero { min-height: 430px; display: flex; align-items: end; color: white; background: var(--forest-dark); }
@@ -93,11 +93,11 @@ main { overflow: hidden; }
 .page-heading h1 { max-width: 840px; }
 .page-heading p { max-width: 650px; margin: 0; color: #d9e1da; font-size: 1.12rem; }
 .subpage-hero-image { background-position: center; background-size: cover; }
-.subpage-hero-image.talli-hero { background-image: linear-gradient(90deg, rgba(32,55,43,.86), rgba(32,55,43,.25)), url("images/11-tallirakennus.jpg"); }
-.subpage-hero-image.osakkeet-hero { background-image: linear-gradient(90deg, rgba(32,55,43,.86), rgba(32,55,43,.25)), url("images/05-karsinat.jpg"); }
-.subpage-hero-image.merita-hero { background-image: linear-gradient(90deg, rgba(32,55,43,.86), rgba(32,55,43,.25)), url("images/12-hevoset-ulkona.jpg"); }
-.subpage-hero-image.valmentajat-hero { background-image: linear-gradient(90deg, rgba(32,55,43,.86), rgba(32,55,43,.25)), url("images/07-valoisa-maneesi.jpg"); }
-.subpage-hero-image.gallery-hero { background-image: linear-gradient(90deg, rgba(32,55,43,.86), rgba(32,55,43,.25)), url("images/02-ylakerta-aula.jpg"); }
+.subpage-hero-image.talli-hero { background-image: linear-gradient(90deg, rgba(32,55,43,.86), rgba(32,55,43,.25)), url("11-tallirakennus.jpg"); }
+.subpage-hero-image.osakkeet-hero { background-image: linear-gradient(90deg, rgba(32,55,43,.86), rgba(32,55,43,.25)), url("05-karsinat.jpg"); }
+.subpage-hero-image.merita-hero { background-image: linear-gradient(90deg, rgba(32,55,43,.86), rgba(32,55,43,.25)), url("12-hevoset-ulkona.jpg"); }
+.subpage-hero-image.valmentajat-hero { background-image: linear-gradient(90deg, rgba(32,55,43,.86), rgba(32,55,43,.25)), url("07-valoisa-maneesi.jpg"); }
+.subpage-hero-image.gallery-hero { background-image: linear-gradient(90deg, rgba(32,55,43,.86), rgba(32,55,43,.25)), url("02-ylakerta-aula.jpg"); }
 
 .content-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(280px, .75fr); gap: 32px; align-items: start; }
 .prose-card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(28px, 5vw, 48px); }
